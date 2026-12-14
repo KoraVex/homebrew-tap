@@ -7,7 +7,7 @@ cask "clicla" do
   desc "Native macOS AI disk auditor & safe cleaner (Swift 6 + SwiftUI)"
   homepage "https://github.com/KoraVex/CliCla"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "CliCla.app"
 
