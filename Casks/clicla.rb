@@ -1,6 +1,6 @@
 cask "clicla" do
-  version "1.16.1"
-  sha256 "68cb7bdb201b4aad4b437fd6f02ef9911b3ac3f0cb21334b010f05d132734d89"
+  version "1.16.2"
+  sha256 "f4b7cb25f73dbc4d050a568c56db986be0190ae703b54ee99098a56a61648b0c"
 
   url "https://github.com/KoraVex/CliCla/releases/download/v#{version}/CliCla-#{version}.zip"
   name "CliCla"
